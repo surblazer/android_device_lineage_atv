@@ -29,7 +29,7 @@ interface RemoteProgrammer {
     /** Whether every code of [codeSet] can be sent to this remote. */
     fun supports(codeSet: CodeSet): Boolean
 
-    /** Makes the remote send [codeSet]'s codes from its power and volume buttons. */
+    /** Makes the remote send [codeSet]'s codes from those of its buttons it has. */
     suspend fun program(session: GattSession, codeSet: CodeSet)
 
     /** Makes the remote stop sending IR. */
